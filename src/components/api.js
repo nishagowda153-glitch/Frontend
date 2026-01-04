@@ -1,0 +1,1 @@
+export const host = 'https://backend-83bk.onrender.com/expense'
